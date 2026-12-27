@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-
+# function of pandas series
 df = pd.read_csv('pandas&matplotlib/subs.csv')
 subs = df["Subscribers gained"] #converted dataframe into series
 print(type(subs))
